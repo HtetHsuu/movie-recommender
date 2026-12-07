@@ -5,7 +5,3 @@
 - `index.html`: 웹페이지 (500편 × 3모델 추천 결과가 JSON으로 포함되어 있어 서버 없이 동작)
 - 추천 결과는 `영화데이터셋_데이터분석_통합스크립트.py`로 계산
 
-## Vercel 배포
-1. 이 폴더를 GitHub 저장소로 올린다.
-2. vercel.com → Add New → Project → 저장소 Import
-3. Framework Preset: **Other**, Build Command·Output Directory는 비워 둔 채 Deploy
